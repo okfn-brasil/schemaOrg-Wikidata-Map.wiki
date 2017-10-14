@@ -21,3 +21,9 @@ Registering the *SchemaOrg mapping to Wikidata*, so, in the source code of Schem
 Reference models  or use case 
 * https://www.w3.org/TR/vocab-dqv/#mapping-ISOZaveri
 * ...
+
+## Remember
+* Problems that can be solved by the Ontology alignment:
+   * Organization vs Group: https://github.com/schemaorg/schemaorg/issues/1466
+   * Organization vs Agent: https://github.com/schemaorg/schemaorg/issues/700
+
